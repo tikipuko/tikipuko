@@ -1,6 +1,6 @@
 # Hi, I'm José 👋
 
-**Mobile Engineer @ Deloitte Digital** · Coimbra, Portugal 🇵🇹
+**Mobile Engineer** · Coimbra, Portugal 🇵🇹
 
 I build native iOS apps and cross-platform Flutter experiences, with a focus on extending mobile to peripheral ecosystems — **watchOS · CarPlay · visionOS**.
 
@@ -26,7 +26,7 @@ I build native iOS apps and cross-platform Flutter experiences, with a focus on 
 
 ### 🎓 Background
 
-Bachelor's in Informatics Engineering — Polytechnic University of Coimbra *(in progress)*
+Bachelor's in Informatics Engineering — Polytechnic University of Coimbra
 
 ### 📫 Reach me
 
